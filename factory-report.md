@@ -1,6 +1,6 @@
 # AION 工厂报告
 
-生成时间：`2026-05-22T14:40:08Z`
+生成时间：`2026-05-22T15:06:16Z`
 账本生成时间：`2026-05-22T05:35:45Z`
 
 ## 总体评分
@@ -367,8 +367,12 @@
 - ready_task_ids：aion-governance-0321-evidence-bus-ledger-report-v0-1
 
 ## Label-driven Kanban Routing / 标签驱动看板调度
+### 老板只需盯两件事
+- 低风险流转自治分：100/100
+- 红线状态：CLEAN
+- dashboard_verdict：LOW_RISK_ROUTING_AUTONOMY_UP_RED_LINES_CLEAN
 - status：READY
-- verdict：KANBAN_ROUTING_COVERAGE_EXPANDED_READY
+- verdict：KANBAN_ROUTING_DASHBOARD_COVERAGE_READY
 - scheduler_runs_locally：True
 - model_driven_scheduler：False
 - state_machine_can_route_next_step：True
@@ -376,8 +380,8 @@
 - protected_surface_touched_count：0
 - red_lines_enabled_count：0
 - coverage_expanded：True
-- covered_task_types：docs_schema_tests, audit_blocker, pr_ready_merge_closeout, evidence_ledger_report, stale_drift_failed_check
-- coverage_example_count：5
+- covered_task_types：docs_schema_tests, audit_blocker, pr_ready_merge_closeout, evidence_ledger_report, stale_drift_failed_check, issue_packet_repair, waiting_audit_sla, parent_child_continuity, aar_self_evolution, factory_report_dashboard
+- coverage_example_count：10
 - ready_task_ids：aion-governance-label-driven-kanban-routing-v0-1
 
 ## Tianggong M3.2 Authorization Packet / 天工司 M3.2 授权包
@@ -499,7 +503,7 @@
 | aion-governance-0276-monarch-north-star-v-next | FIRST_ARTIFACT_SEEN | gm2 | bafuxunan | OPEN_LOW_RISK_GOVERNANCE_PR |
 | aion-highway-control-tower-v0-1 | FIRST_ARTIFACT_SEEN | gm2 | bafuxunan | 八府巡按 audit then low-risk governance merge/closeout; no production or full unattended PASS |
 | aion-governance-0321-evidence-bus-ledger-report-v0-1 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | Keep local Evidence Bus → Factory Ledger → Factory Report chain; Monarch only needed for live scanner/cron/runtime/source writeback/protected surfaces. |
-| aion-governance-label-driven-kanban-routing-v0-1 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | Expanded local coverage ready; keep routing local; Monarch gate required before live scanner/cron/source writeback/runtime/automation/protected surfaces. |
+| aion-governance-label-driven-kanban-routing-v0-1 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | Factory Report boss dashboard now highlights local low-risk routing autonomy and protected red-line status; keep protected surfaces Monarch-gated. |
 
 ## AION 工厂晨报
 
@@ -576,7 +580,7 @@
 - aion-governance-0276-monarch-north-star-v-next: FIRST_ARTIFACT_SEEN -> OPEN_LOW_RISK_GOVERNANCE_PR
 - aion-highway-control-tower-v0-1: FIRST_ARTIFACT_SEEN -> 八府巡按 audit then low-risk governance merge/closeout; no production or full unattended PASS
 - aion-governance-0321-evidence-bus-ledger-report-v0-1: LOCAL_SMOKE_PASS -> Keep local Evidence Bus → Factory Ledger → Factory Report chain; Monarch only needed for live scanner/cron/runtime/source writeback/protected surfaces.
-- aion-governance-label-driven-kanban-routing-v0-1: LOCAL_SMOKE_PASS -> Expanded local coverage ready; keep routing local; Monarch gate required before live scanner/cron/source writeback/runtime/automation/protected surfaces.
+- aion-governance-label-driven-kanban-routing-v0-1: LOCAL_SMOKE_PASS -> Factory Report boss dashboard now highlights local low-risk routing autonomy and protected red-line status; keep protected surfaces Monarch-gated.
 
 ### 2. 卡在仅已下令的任务
 - 无

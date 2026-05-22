@@ -1,6 +1,6 @@
 {
   "title": "AION 工厂报告",
-  "generated_at": "2026-05-22T14:40:08Z",
+  "generated_at": "2026-05-22T15:06:16Z",
   "ledger_generated_at": "2026-05-22T05:35:45Z",
   "project_filter": null,
   "score": {
@@ -1946,11 +1946,33 @@
       "audit_blocker",
       "pr_ready_merge_closeout",
       "evidence_ledger_report",
-      "stale_drift_failed_check"
+      "stale_drift_failed_check",
+      "issue_packet_repair",
+      "waiting_audit_sla",
+      "parent_child_continuity",
+      "aar_self_evolution",
+      "factory_report_dashboard"
     ],
-    "coverage_example_count": 5,
+    "coverage_example_count": 10,
+    "boss_watch_items": [
+      "local_low_risk_routing_autonomy",
+      "protected_surface_red_line_status"
+    ],
+    "protected_surfaces_clean": [
+      "live_scanner",
+      "cron_required_mode",
+      "source_object_writeback",
+      "runtime_gateway_external_executor",
+      "automation_restore",
+      "production_payment_db_webhook_secret_customer_data",
+      "full_unattended_ready_claim"
+    ],
+    "protected_surfaces_blocked": [],
+    "routing_autonomy_score": 100,
+    "red_line_status": "CLEAN",
+    "dashboard_verdict": "LOW_RISK_ROUTING_AUTONOMY_UP_RED_LINES_CLEAN",
     "status": "READY",
-    "verdict": "KANBAN_ROUTING_COVERAGE_EXPANDED_READY"
+    "verdict": "KANBAN_ROUTING_DASHBOARD_COVERAGE_READY"
   },
   "elder_senate_summary": {
     "title": "AION Elder Senate / 长老院",
@@ -3171,7 +3193,7 @@
       "first_artifact": "factory/kanban-routing/label-driven-kanban-routing-contract.v0.1.json",
       "pr": "https://github.com/kiddhu/aion-governance/pull/325",
       "source_issue": "https://github.com/kiddhu/aion-governance/issues/79",
-      "next_gate": "Expanded local coverage ready; keep routing local; Monarch gate required before live scanner/cron/source writeback/runtime/automation/protected surfaces.",
+      "next_gate": "Factory Report boss dashboard now highlights local low-risk routing autonomy and protected red-line status; keep protected surfaces Monarch-gated.",
       "board_verdict": "PREPARE_ONLY",
       "board_authorization_level": "L2",
       "board_monarch_required": false
@@ -3251,7 +3273,7 @@
       "aion-governance-0276-monarch-north-star-v-next: FIRST_ARTIFACT_SEEN -> OPEN_LOW_RISK_GOVERNANCE_PR",
       "aion-highway-control-tower-v0-1: FIRST_ARTIFACT_SEEN -> 八府巡按 audit then low-risk governance merge/closeout; no production or full unattended PASS",
       "aion-governance-0321-evidence-bus-ledger-report-v0-1: LOCAL_SMOKE_PASS -> Keep local Evidence Bus → Factory Ledger → Factory Report chain; Monarch only needed for live scanner/cron/runtime/source writeback/protected surfaces.",
-      "aion-governance-label-driven-kanban-routing-v0-1: LOCAL_SMOKE_PASS -> Expanded local coverage ready; keep routing local; Monarch gate required before live scanner/cron/source writeback/runtime/automation/protected surfaces."
+      "aion-governance-label-driven-kanban-routing-v0-1: LOCAL_SMOKE_PASS -> Factory Report boss dashboard now highlights local low-risk routing autonomy and protected red-line status; keep protected surfaces Monarch-gated."
     ],
     "tasks_stuck_at_order_posted_only": [],
     "tasks_missing_runtime_handle": [
