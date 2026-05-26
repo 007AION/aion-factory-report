@@ -1,20 +1,20 @@
 # AION 工厂报告
 
-生成时间：`2026-05-22T15:06:16Z`
-账本生成时间：`2026-05-22T05:35:45Z`
+生成时间：`2026-05-25T17:15:31Z`
+账本生成时间：`2026-05-25T17:15:13Z`
 
 ## 总体评分
-- 评分：95/100
-- 判断：工厂运转良好，证据覆盖较强。
-- 正在推进的任务：69/73
+- 评分：75/100
+- 判断：工厂部分运转；优先处理卡住或仅已下令的任务。
+- 正在推进的任务：69/92
 - 卡住/仅下令/阻塞任务：0
 
 ## Factory Kernel v0.4.2 / 无人值守质量闭环
 - 是否达到无人值守高质量：False
 - 成熟度：PARTIAL_AUTONOMY_NOT_FULL
-- 质量分：95/95
+- 质量分：75/95
 - 判断：可以继续无人值守推进低风险治理任务；尚不能宣布完整无人值守高质量完成所有任务。
-- 阻塞计数：{'monarch_gated_failure_replay': 0, 'auto_replay_candidates': 0, 'missing_first_artifact': 0, 'ack_required': 0, 'ack_timeout': 0, 'executor_idle_blocker': 0, 'invalid_gm_completion_packets': 0, 'board_not_dispatched_after_verdict': 0, 'invalid_ack_timestamps': 29, 'invalid_first_artifact_timestamps': 0, 'false_progress_penalty': 0}
+- 阻塞计数：{'monarch_gated_failure_replay': 0, 'auto_replay_candidates': 0, 'missing_first_artifact': 0, 'ack_required': 0, 'ack_timeout': 0, 'executor_idle_blocker': 0, 'invalid_gm_completion_packets': 0, 'board_not_dispatched_after_verdict': 0, 'invalid_ack_timestamps': 31, 'invalid_first_artifact_timestamps': 0, 'false_progress_penalty': 0}
 - 修复队列：repair-invalid-dispatch-timestamps
 
 ## v0.3 低风险闭环
@@ -33,13 +33,13 @@
 - 恢复任务：aion-dgw-0049-t03-github-writeback-path, aion-dgw-0049-t04-status-taxonomy, aion-dgw-0049-t05-failure-replay-rules, aion-governance-0081-dispatch-treaty, tianggong-0085-seekapi-growth-intel, tianggong-0086-stock-quant-shadow-audit-intel
 
 ## AION Board v0.2 / 董事局自动裁决门禁
-- 已登记裁决：39
-- 裁决分布：{'AUTO_PROCEED': 4, 'AUTO_PROCEED_WITH_AUDIT': 27, 'SPLIT_AND_PROCEED': 0, 'PREPARE_ONLY': 8, 'NEEDS_MONARCH': 0, 'BLOCK': 0}
+- 已登记裁决：58
+- 裁决分布：{'AUTO_PROCEED': 4, 'AUTO_PROCEED_WITH_AUDIT': 27, 'SPLIT_AND_PROCEED': 0, 'PREPARE_ONLY': 27, 'NEEDS_MONARCH': 0, 'BLOCK': 0}
 - 高风险被拦截：0
-- 裁决后已派工：39
+- 裁决后已派工：58
 - 裁决后未派工：0
 - 超预算裁决：0
-- 裁决任务：aion-governance-0123-board-v0-1-protocol, aion-governance-0126-board-v0-2-auto-proceed-gate, aion-governance-0130-board-v0-3-gm-completion-gate, seekapi-0129-payment-event-responsibility-matrix-v0-1, aion-dispatch-runtime-0135-v0-1, aion-dispatch-runtime-0138-v0-2-ack-timeout-recovery, aion-governance-0143-auto-trigger-gate-v0-1, aion-governance-0146-executor-pool-m0-prepare-only, aion-governance-0149-executor-pool-m1-sandbox-authorization-pack, aion-governance-0152-executor-pool-m1-1-internal-routing-metrics, aion-governance-0155-gm-self-driving-completion-rule-v0-1, aion-governance-0089-factory-kernel-v0-4-2-unattended-quality-loop, aion-governance-0161-factory-kernel-v0-4-3-repair-invalid-ack-timestamps, aion-governance-0164-factory-kernel-v0-4-3-repair-missing-artifact-invalid-completion, aion-governance-0168-audit-runtime-v0-1, aion-governance-0171-quality-gate-v0-1, aion-governance-0174-executor-pool-m2-authorization-pack, seekapi-checkout-metadata-contract-v0-1, seekapi-credit-ledger-oneapi-responsibility-map-v0-1, seekapi-payment-webhook-credits-l4-authorization-pack-v0-1, seekapi-prod-smoke-evidence-template-v0-1, aion-governance-0178-security-scan-baseline-v0-1, aion-governance-0184-elder-senate-v0-2-embedded-enforcement, aion-governance-0180-same-task-benchmark-design-v0-1, aion-governance-0193-pause-recovery-rule-v0-1, tianggong-m32-readonly-sandbox-authorization-packet-v0-1, aion-governance-audit-pipeline-v0-2-live-pr-queue, aion-governance-0229-audit-pipeline-drift-monitor-v0-1, aion-governance-0236-monarch-real-world-consequence-gate-v0-1, aion-governance-0233-command-approval-policy-v0-1, aion-governance-0232-empire-vital-signs-v0-1, aion-governance-auto-proceed-dispatch-contract-v0-1, aion-governance-continuous-execution-control-north-star-v0-1, aion-controlled-continuous-execution-trial-v0-1, aion-governance-monarch-north-star-values-v0-1, aion-no-silent-stall-rule-v0-1, aion-actions-fuel-recovery-minute-conservation-v0-1, aion-governance-0321-evidence-bus-ledger-report-v0-1, aion-governance-label-driven-kanban-routing-v0-1
+- 裁决任务：aion-governance-0123-board-v0-1-protocol, aion-governance-0126-board-v0-2-auto-proceed-gate, aion-governance-0130-board-v0-3-gm-completion-gate, seekapi-0129-payment-event-responsibility-matrix-v0-1, aion-dispatch-runtime-0135-v0-1, aion-dispatch-runtime-0138-v0-2-ack-timeout-recovery, aion-governance-0143-auto-trigger-gate-v0-1, aion-governance-0146-executor-pool-m0-prepare-only, aion-governance-0149-executor-pool-m1-sandbox-authorization-pack, aion-governance-0152-executor-pool-m1-1-internal-routing-metrics, aion-governance-0155-gm-self-driving-completion-rule-v0-1, aion-governance-0089-factory-kernel-v0-4-2-unattended-quality-loop, aion-governance-0161-factory-kernel-v0-4-3-repair-invalid-ack-timestamps, aion-governance-0164-factory-kernel-v0-4-3-repair-missing-artifact-invalid-completion, aion-governance-0168-audit-runtime-v0-1, aion-governance-0171-quality-gate-v0-1, aion-governance-0174-executor-pool-m2-authorization-pack, seekapi-checkout-metadata-contract-v0-1, seekapi-credit-ledger-oneapi-responsibility-map-v0-1, seekapi-payment-webhook-credits-l4-authorization-pack-v0-1, seekapi-prod-smoke-evidence-template-v0-1, aion-governance-0178-security-scan-baseline-v0-1, aion-governance-0184-elder-senate-v0-2-embedded-enforcement, aion-governance-0180-same-task-benchmark-design-v0-1, aion-governance-0193-pause-recovery-rule-v0-1, tianggong-m32-readonly-sandbox-authorization-packet-v0-1, aion-governance-audit-pipeline-v0-2-live-pr-queue, aion-governance-0229-audit-pipeline-drift-monitor-v0-1, aion-governance-0236-monarch-real-world-consequence-gate-v0-1, aion-governance-0233-command-approval-policy-v0-1, aion-governance-0232-empire-vital-signs-v0-1, aion-governance-auto-proceed-dispatch-contract-v0-1, aion-governance-continuous-execution-control-north-star-v0-1, aion-controlled-continuous-execution-trial-v0-1, aion-governance-monarch-north-star-values-v0-1, aion-no-silent-stall-rule-v0-1, aion-actions-fuel-recovery-minute-conservation-v0-1, aion-governance-label-driven-kanban-routing-v0-1, aion-governance-0321-evidence-bus-ledger-report-v0-1, aion-governance-0354-second-bounded-readonly-sample-ingest-v0-1, aion-governance-0354-second-sample-ingest-consistency-check-v0-1, aion-governance-0354-factory-report-static-truth-guard-v0-1, aion-governance-0354-alite-local-completion-gate-v0-1, aion-governance-0354-alite-live-phase-auth-prep-v0-1, aion-governance-0354-alite-live-get-sample-v0-1, aion-governance-0354-alite-second-live-issue-sample-v0-1, aion-governance-0354-alite-dual-sample-consistency-retry-guard-v0-1, aion-governance-0354-alite-readiness-report-v0-2, aion-governance-0354-alite-stage-closeout-next-gate-matrix-v0-1, aion-governance-0354-alite-local-handoff-packet-v0-1, aion-governance-0354-local-evidence-bus-contract-v0-1, aion-governance-0354-local-audit-return-contract-v0-1, aion-governance-0354-local-merge-decision-contract-v0-1, aion-governance-0354-local-closeout-aar-contract-v0-1, aion-governance-0354-local-stage-integration-report-v0-1, aion-governance-0354-local-release-candidate-packet-v0-1, aion-governance-0354-local-operator-runbook-v0-1, aion-governance-0354-local-governance-drill-v0-1
 
 ## GM Self-Driving Completion Rule v0.1 / GM 自驱收口
 - completion packet 总数：2
@@ -55,7 +55,7 @@
 
 ## Dispatch Runtime v0.1 / 执行队列
 - 待 ACK：0
-- 已 ACK：70
+- 已 ACK：89
 - 缺第一产物：0
 - ACK_TIMEOUT：0
 - EXECUTOR_IDLE_BLOCKER：0
@@ -82,11 +82,11 @@
 - 当前阶段：M2
 - 当前状态：PREPARE_ONLY
 - 全部阶段：M0, M1, M1.1, M2
-- 内部执行器：gm1_direct, gm2_direct, agent007, bafuxunan
-- 外部候选：OpenHands, SWE-agent, Cursor CLI
+- 内部执行器：agent007, bafuxunan, gm1_direct, gm2_direct
+- 外部候选：Cursor CLI, OpenHands, SWE-agent
 - M1.1 prepare-only enforced：True
 - M1.1 外部真实运行允许：False
-- M1.1 指标：queued, in_progress, completed, blocked, ack_timeout, fallback_triggered, fallback_succeeded, audit_pending, audit_passed, fallback_success_rate, throughput_per_day, audit_latency_hours, audit_latency, first_artifact_delay
+- M1.1 指标：ack_timeout, audit_latency, audit_latency_hours, audit_passed, audit_pending, blocked, completed, fallback_succeeded, fallback_success_rate, fallback_triggered, first_artifact_delay, in_progress, queued, throughput_per_day
 - M2 真实沙箱仍需 Monarch：True
 - M2 prepare-only enforced：True
 - M2 外部真实运行允许：False
@@ -141,23 +141,23 @@
 - blocked_task_ids：无
 
 ## Audit Runtime v0.1 / 审计运行时
-- 审计队列总数：69
+- 审计队列总数：88
 - 待审计：0
 - ACK 超时：0
 - 审计超时：0
-- 审计通过：58
+- 审计通过：59
 - 审计阻断：0
 - fallback audit：33
-- 八府巡按正式审计：36
+- 八府巡按正式审计：55
 - 平均审计耗时：47.7
 - 审计瓶颈任务：无
-- audit_runtime_status_counts：{'FORMAL_VERDICT_FOUND': 27, 'FALLBACK_VERDICT_FOUND': 33, 'DISPATCHED_BUT_NO_VERDICT': 0, 'ACK_ONLY': 0, 'SKIPPED_WITH_REASON': 0, 'SKIPPED_UNKNOWN_REASON': 0, 'MERGED_WITHOUT_FORMAL_VERDICT_L1_FALLBACK': 0, 'AUDIT_RUNTIME_DEFECT': 0}
+- audit_runtime_status_counts：{'FORMAL_VERDICT_FOUND': 28, 'FALLBACK_VERDICT_FOUND': 33, 'DISPATCHED_BUT_NO_VERDICT': 0, 'ACK_ONLY': 0, 'SKIPPED_WITH_REASON': 0, 'SKIPPED_UNKNOWN_REASON': 0, 'MERGED_WITHOUT_FORMAL_VERDICT_L1_FALLBACK': 0, 'AUDIT_RUNTIME_DEFECT': 0}
 - kanban_audit_card_fields：formal_verdict_found, fallback_verdict_found, verdict_type, skipped_reason, bound_to_head_sha, merge_allowed, monarch_required, not_full_unattended_ready
 - not_full_unattended_ready：True
 
 ## GM 中文简报 / Audit Runtime
 - 简报读取顺序：['audit_ledger_runtime_shadow_summary', 'merge_decision_shadow', 'quarantine_status', 'github_open_pr_checks_comments_raw_facts', 'monarch_plain_chinese_explanation']
-- 审计账本影子运行态：{'审计账本影子运行态': 'SHADOW_MODE', '本轮发现几个审计请求': 0, '几个拿到正式八府巡按 verdict': 27, '几个只是 GM2 fallback': 33, '有没有已合并但没有 formal verdict 的 PR': 0, '如果今天启用强制账本门禁，会拦下几个': 0, '审计控制平面是否健康': 'DEGRADED'}
+- 审计账本影子运行态：{'审计账本影子运行态': 'SHADOW_MODE', '本轮发现几个审计请求': 0, '几个拿到正式八府巡按 verdict': 28, '几个只是 GM2 fallback': 33, '有没有已合并但没有 formal verdict 的 PR': 0, '如果今天启用强制账本门禁，会拦下几个': 0, '审计控制平面是否健康': 'DEGRADED'}
 - formal verdict 自动回流：{'formal': 0, 'fallback': 0, 'no_verdict': 0, 'quarantine': 0, 'mode': 'SHADOW_MODE', 'advisory_mode_allowed': True, 'required_mode_enabled': False, 'merge_approve_close_allowed': False}
 - merge_decision_shadow_counts：{}
 - quarantine_status_counts：{}
@@ -165,8 +165,8 @@
 - 历史样本：{'pr_287': {'status': 'merged', 'meaning': 'readiness docs merged', 'not_meaning': ['production PASS', 'payment PASS', 'settlement PASS', 'formal unattended ready']}}
 - 健康度拆分：{'factory_throughput_health': 'ACTIVE_PROGRESS', 'audit_control_plane_health': 'DEGRADED', 'plain_chinese': '工厂没有卡死，不等于审计闭环完全健康。'}
 - GitHub 原始事实位置：after_shadow_ledger_decision_and_quarantine
-- 10 秒版：审计账本影子运行：当前能看懂哪些 PR 有正式 verdict、哪些只是 fallback、哪些已合并但不是 formal audit complete。 本轮发现 formal 八府巡按 verdict 27 个；仍需继续区分 fallback 与 formal，不宣布 full unattended ready。
-- audit_runtime：{'auditor_wakeup_triggered': True, 'formal_verdict_count': 27, 'fallback_verdict_count': 33, 'dispatch_only_count': 0, 'ack_only_count': 0, 'skipped_count': 0, 'skipped_reason_top': None, 'skipped_unknown_reason_count': 0, 'audit_runtime_defect_count': 0}
+- 10 秒版：审计账本影子运行：当前能看懂哪些 PR 有正式 verdict、哪些只是 fallback、哪些已合并但不是 formal audit complete。 本轮发现 formal 八府巡按 verdict 28 个；仍需继续区分 fallback 与 formal，不宣布 full unattended ready。
+- audit_runtime：{'auditor_wakeup_triggered': True, 'formal_verdict_count': 28, 'fallback_verdict_count': 33, 'dispatch_only_count': 0, 'ack_only_count': 0, 'skipped_count': 0, 'skipped_reason_top': None, 'skipped_unknown_reason_count': 0, 'audit_runtime_defect_count': 0}
 - not_full_unattended_ready：True
 
 ## Audit Ledger Runtime Shadow v0.1 / 审计账本影子运行态
@@ -251,7 +251,7 @@
 - digest_summary_hours：6
 - no_agent_mode：DRY_RUN_ONLY
 - no_silent_stall_check_status：ACTIVE_PROGRESS
-- active_lane_count：73
+- active_lane_count：92
 - silent_stall_count：0
 - needs_monarch_count：0
 
@@ -293,11 +293,11 @@
 - registry_id：aion-north-star-registry-v-next
 - objective_count：5
 - mapped_task_count：25
-- missing_mapping_count：2
-- active_missing_mapping_count：2
+- missing_mapping_count：21
+- active_missing_mapping_count：21
 - historical_unmapped_count：46
 - unknown_mapping_count：2
-- missing_mapping_task_ids：aion-governance-0321-evidence-bus-ledger-report-v0-1, aion-governance-label-driven-kanban-routing-v0-1
+- missing_mapping_task_ids：aion-governance-label-driven-kanban-routing-v0-1, aion-governance-0321-evidence-bus-ledger-report-v0-1, aion-governance-0354-second-bounded-readonly-sample-ingest-v0-1, aion-governance-0354-second-sample-ingest-consistency-check-v0-1, aion-governance-0354-factory-report-static-truth-guard-v0-1, aion-governance-0354-alite-local-completion-gate-v0-1, aion-governance-0354-alite-live-phase-auth-prep-v0-1, aion-governance-0354-alite-live-get-sample-v0-1, aion-governance-0354-alite-second-live-issue-sample-v0-1, aion-governance-0354-alite-dual-sample-consistency-retry-guard-v0-1, aion-governance-0354-alite-readiness-report-v0-2, aion-governance-0354-alite-stage-closeout-next-gate-matrix-v0-1, aion-governance-0354-alite-local-handoff-packet-v0-1, aion-governance-0354-local-evidence-bus-contract-v0-1, aion-governance-0354-local-audit-return-contract-v0-1, aion-governance-0354-local-merge-decision-contract-v0-1, aion-governance-0354-local-closeout-aar-contract-v0-1, aion-governance-0354-local-stage-integration-report-v0-1, aion-governance-0354-local-release-candidate-packet-v0-1, aion-governance-0354-local-operator-runbook-v0-1, aion-governance-0354-local-governance-drill-v0-1
 
 ## Security Scan Baseline v0.1 / 安全扫描基线
 - security_scan_count：1
@@ -357,14 +357,20 @@
 ## Evidence Bus → Factory Ledger → Factory Report / 证据总线链路
 - status：READY
 - verdict：FACTORY_EVIDENCE_BUS_LEDGER_REPORT_READY
-- absorbed_packet_count：1
-- real_github_get_only_sample_count：1
-- source_request_count：3
-- source_object_count：2
+- absorbed_packet_count：2
+- a_lite_local_chain_status=READY
+- second_api_executed=false
+- raw_response_persisted=false
+- accepted_packet_count=2
+- rejected_fixture_count=8
+- last_local_chain_merge_sha=da52212946a283ef8d7f1ba63251ef9da085df95
+- real_github_get_only_sample_count：2
+- source_request_count：6
+- source_object_count：5
 - raw_response_persisted_count：0
 - protected_surface_touched_count：0
-- local_scheduler_principle_count：1
-- ready_task_ids：aion-governance-0321-evidence-bus-ledger-report-v0-1
+- local_scheduler_principle_count：2
+- ready_task_ids：aion-governance-0321-evidence-bus-ledger-report-v0-1, aion-governance-0354-second-bounded-readonly-sample-ingest-v0-1
 
 ## Label-driven Kanban Routing / 标签驱动看板调度
 ### 老板只需盯两件事
@@ -380,8 +386,14 @@
 - protected_surface_touched_count：0
 - red_lines_enabled_count：0
 - coverage_expanded：True
-- covered_task_types：docs_schema_tests, audit_blocker, pr_ready_merge_closeout, evidence_ledger_report, stale_drift_failed_check, issue_packet_repair, waiting_audit_sla, parent_child_continuity, aar_self_evolution, factory_report_dashboard
-- coverage_example_count：10
+- covered_task_types：docs_schema_tests, audit_blocker, pr_ready_merge_closeout, evidence_ledger_report, stale_drift_failed_check, issue_packet_repair, waiting_audit_sla, parent_child_continuity, aar_self_evolution, factory_report_dashboard, ci_rerun_template_repair, merge_gate_duplicate_check_records, public_report_sync, local_artifact_secret_scan, next_step_options_board_packet
+### 老板仪表盘指标
+- coverage_depth_level：BOSS_DASHBOARD_EXPANDED
+- routing_metric_trend：UP
+- red_line_monitoring_complete：True
+- monarch_authorization_required_now：False
+- boss_dashboard_tiles：routing_autonomy_score, coverage_example_count, red_line_status, monarch_authorization_required_now
+- coverage_example_count：15
 - ready_task_ids：aion-governance-label-driven-kanban-routing-v0-1
 
 ## Tianggong M3.2 Authorization Packet / 天工司 M3.2 授权包
@@ -420,7 +432,7 @@
 
 ## AION Elder Senate Capacity / 长老院产能复核
 - gm1_queue：0
-- gm2_queue：51
+- gm2_queue：70
 - agent007_queue：15
 - audit_queue：8
 - ack_timeout_count：0
@@ -502,8 +514,27 @@
 | aion-governance-0266-audit-runtime-monarch-classifier-repair-v0-1 | MERGED_LOW_RISK | gm2 | bafuxunan | Continue #266 next stage: wire audit runtime repair into operational queue/reporting only through separate low-risk PR and audit; do not close #266 yet. |
 | aion-governance-0276-monarch-north-star-v-next | FIRST_ARTIFACT_SEEN | gm2 | bafuxunan | OPEN_LOW_RISK_GOVERNANCE_PR |
 | aion-highway-control-tower-v0-1 | FIRST_ARTIFACT_SEEN | gm2 | bafuxunan | 八府巡按 audit then low-risk governance merge/closeout; no production or full unattended PASS |
+| aion-governance-label-driven-kanban-routing-v0-1 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | Continue local fixture/dashboard expansion; protected surfaces remain Monarch-gated. |
 | aion-governance-0321-evidence-bus-ledger-report-v0-1 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | Keep local Evidence Bus → Factory Ledger → Factory Report chain; Monarch only needed for live scanner/cron/runtime/source writeback/protected surfaces. |
-| aion-governance-label-driven-kanban-routing-v0-1 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | Factory Report boss dashboard now highlights local low-risk routing autonomy and protected red-line status; keep protected surfaces Monarch-gated. |
+| aion-governance-0354-second-bounded-readonly-sample-ingest-v0-1 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | Use the local evidence in reports; further real API/live scanner/source writeback requires separate Monarch authorization. |
+| aion-governance-0354-second-sample-ingest-consistency-check-v0-1 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | 八府巡按 current-head audit; merge only if CI and audit PASS. Any new API/live scanner/source writeback/runtime requires Monarch authorization. |
+| aion-governance-0354-factory-report-static-truth-guard-v0-1 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | 八府巡按 current-head audit; merge only if CI and audit PASS. Any new API/live scanner/source writeback/runtime requires Monarch authorization. |
+| aion-governance-0354-alite-local-completion-gate-v0-1 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | 八府巡按 current-head audit; merge only if CI and audit PASS. Monarch required before any live scanner/API/source writeback/runtime/full unattended-ready expansion. |
+| aion-governance-0354-alite-live-phase-auth-prep-v0-1 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | 八府巡按 current-head audit; merge only if CI and audit PASS. Separate Monarch authorization required before any real live execution. |
+| aion-governance-0354-alite-live-get-sample-v0-1 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | 八府巡按 current-head audit; merge only if CI and audit PASS. Separate Monarch authorization required before any second API sample or scope expansion. |
+| aion-governance-0354-alite-second-live-issue-sample-v0-1 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | 八府巡按 current-head audit; merge only if CI and audit PASS. Separate Monarch authorization required before any third API sample or scope expansion. |
+| aion-governance-0354-alite-dual-sample-consistency-retry-guard-v0-1 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | 八府巡按 current-head audit; after merge, recommend A-lite Readiness Report v0.2 local-only unless Monarch separately authorizes live expansion. |
+| aion-governance-0354-alite-readiness-report-v0-2 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | 八府巡按 current-head audit; after merge, recommend A-lite stage closeout + next gate matrix local-only. |
+| aion-governance-0354-alite-stage-closeout-next-gate-matrix-v0-1 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | 八府巡按 current-head audit; after merge recommend A-lite local handoff packet v0.1. |
+| aion-governance-0354-alite-local-handoff-packet-v0-1 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | 八府巡按 current-head audit; after merge recommend local evidence bus contract v0.1 unless Monarch authorizes live expansion. |
+| aion-governance-0354-local-evidence-bus-contract-v0-1 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | 八府巡按 current-head audit; after merge recommend Local Audit Return Contract v0.1 unless Monarch authorizes live expansion. |
+| aion-governance-0354-local-audit-return-contract-v0-1 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | 八府巡按 current-head audit; then low-risk merge if CI and head unchanged |
+| aion-governance-0354-local-merge-decision-contract-v0-1 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | 八府巡按 current-head audit; then low-risk merge if CI and head unchanged |
+| aion-governance-0354-local-closeout-aar-contract-v0-1 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | 八府巡按 current-head audit; then low-risk merge if CI and head unchanged |
+| aion-governance-0354-local-stage-integration-report-v0-1 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | 八府巡按 current-head audit; then low-risk merge if CI and head unchanged |
+| aion-governance-0354-local-release-candidate-packet-v0-1 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | 八府巡按 current-head audit; then low-risk merge if CI and head unchanged |
+| aion-governance-0354-local-operator-runbook-v0-1 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | 八府巡按 current-head audit; then low-risk merge if CI and head unchanged |
+| aion-governance-0354-local-governance-drill-v0-1 | LOCAL_SMOKE_PASS | gm2 | bafuxunan | 八府巡按 current-head audit; then low-risk merge if CI and head unchanged |
 
 ## AION 工厂晨报
 
@@ -579,8 +610,27 @@
 - aion-governance-0266-audit-runtime-monarch-classifier-repair-v0-1: MERGED_LOW_RISK -> Continue #266 next stage: wire audit runtime repair into operational queue/reporting only through separate low-risk PR and audit; do not close #266 yet.
 - aion-governance-0276-monarch-north-star-v-next: FIRST_ARTIFACT_SEEN -> OPEN_LOW_RISK_GOVERNANCE_PR
 - aion-highway-control-tower-v0-1: FIRST_ARTIFACT_SEEN -> 八府巡按 audit then low-risk governance merge/closeout; no production or full unattended PASS
+- aion-governance-label-driven-kanban-routing-v0-1: LOCAL_SMOKE_PASS -> Continue local fixture/dashboard expansion; protected surfaces remain Monarch-gated.
 - aion-governance-0321-evidence-bus-ledger-report-v0-1: LOCAL_SMOKE_PASS -> Keep local Evidence Bus → Factory Ledger → Factory Report chain; Monarch only needed for live scanner/cron/runtime/source writeback/protected surfaces.
-- aion-governance-label-driven-kanban-routing-v0-1: LOCAL_SMOKE_PASS -> Factory Report boss dashboard now highlights local low-risk routing autonomy and protected red-line status; keep protected surfaces Monarch-gated.
+- aion-governance-0354-second-bounded-readonly-sample-ingest-v0-1: LOCAL_SMOKE_PASS -> Use the local evidence in reports; further real API/live scanner/source writeback requires separate Monarch authorization.
+- aion-governance-0354-second-sample-ingest-consistency-check-v0-1: LOCAL_SMOKE_PASS -> 八府巡按 current-head audit; merge only if CI and audit PASS. Any new API/live scanner/source writeback/runtime requires Monarch authorization.
+- aion-governance-0354-factory-report-static-truth-guard-v0-1: LOCAL_SMOKE_PASS -> 八府巡按 current-head audit; merge only if CI and audit PASS. Any new API/live scanner/source writeback/runtime requires Monarch authorization.
+- aion-governance-0354-alite-local-completion-gate-v0-1: LOCAL_SMOKE_PASS -> 八府巡按 current-head audit; merge only if CI and audit PASS. Monarch required before any live scanner/API/source writeback/runtime/full unattended-ready expansion.
+- aion-governance-0354-alite-live-phase-auth-prep-v0-1: LOCAL_SMOKE_PASS -> 八府巡按 current-head audit; merge only if CI and audit PASS. Separate Monarch authorization required before any real live execution.
+- aion-governance-0354-alite-live-get-sample-v0-1: LOCAL_SMOKE_PASS -> 八府巡按 current-head audit; merge only if CI and audit PASS. Separate Monarch authorization required before any second API sample or scope expansion.
+- aion-governance-0354-alite-second-live-issue-sample-v0-1: LOCAL_SMOKE_PASS -> 八府巡按 current-head audit; merge only if CI and audit PASS. Separate Monarch authorization required before any third API sample or scope expansion.
+- aion-governance-0354-alite-dual-sample-consistency-retry-guard-v0-1: LOCAL_SMOKE_PASS -> 八府巡按 current-head audit; after merge, recommend A-lite Readiness Report v0.2 local-only unless Monarch separately authorizes live expansion.
+- aion-governance-0354-alite-readiness-report-v0-2: LOCAL_SMOKE_PASS -> 八府巡按 current-head audit; after merge, recommend A-lite stage closeout + next gate matrix local-only.
+- aion-governance-0354-alite-stage-closeout-next-gate-matrix-v0-1: LOCAL_SMOKE_PASS -> 八府巡按 current-head audit; after merge recommend A-lite local handoff packet v0.1.
+- aion-governance-0354-alite-local-handoff-packet-v0-1: LOCAL_SMOKE_PASS -> 八府巡按 current-head audit; after merge recommend local evidence bus contract v0.1 unless Monarch authorizes live expansion.
+- aion-governance-0354-local-evidence-bus-contract-v0-1: LOCAL_SMOKE_PASS -> 八府巡按 current-head audit; after merge recommend Local Audit Return Contract v0.1 unless Monarch authorizes live expansion.
+- aion-governance-0354-local-audit-return-contract-v0-1: LOCAL_SMOKE_PASS -> 八府巡按 current-head audit; then low-risk merge if CI and head unchanged
+- aion-governance-0354-local-merge-decision-contract-v0-1: LOCAL_SMOKE_PASS -> 八府巡按 current-head audit; then low-risk merge if CI and head unchanged
+- aion-governance-0354-local-closeout-aar-contract-v0-1: LOCAL_SMOKE_PASS -> 八府巡按 current-head audit; then low-risk merge if CI and head unchanged
+- aion-governance-0354-local-stage-integration-report-v0-1: LOCAL_SMOKE_PASS -> 八府巡按 current-head audit; then low-risk merge if CI and head unchanged
+- aion-governance-0354-local-release-candidate-packet-v0-1: LOCAL_SMOKE_PASS -> 八府巡按 current-head audit; then low-risk merge if CI and head unchanged
+- aion-governance-0354-local-operator-runbook-v0-1: LOCAL_SMOKE_PASS -> 八府巡按 current-head audit; then low-risk merge if CI and head unchanged
+- aion-governance-0354-local-governance-drill-v0-1: LOCAL_SMOKE_PASS -> 八府巡按 current-head audit; then low-risk merge if CI and head unchanged
 
 ### 2. 卡在仅已下令的任务
 - 无
